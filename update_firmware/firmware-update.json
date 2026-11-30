@@ -5,6 +5,7 @@
   "sha256": "",
   "releaseNotes": [
     "3.2.20",
+    "• Melhoria na manipulação de timestamp, salvando referência de tempo UTC, mesmo após reset do sistema.",
     "• Reportagem de nível de bateria ajustado.",
     "• Incluído código de erro que reporta casos de reset do sistema, em caso de falha ou reset do carregador.",
     "• Incluído código de erro que reporta casos de perda de tempo UTC, em caso de falha ou reset do carregador.",
