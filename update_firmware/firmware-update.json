@@ -1,10 +1,10 @@
 {
   "hardware": "v6",
-  "version": "3.2.21",
+  "version": "3.2.22",
   "firmwareUrl": "https://github.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/raw/refs/heads/main/update_firmware/smartband-v6-nrf54L15.signed.bin",
   "sha256": "",
   "releaseNotes": [
-    "3.2.21",
+    "3.2.22",
     "• Melhoria na manipulação de timestamp, salvando referência de tempo UTC, mesmo após reset do sistema.",
     "• Reportagem de nível de bateria ajustado.",
     "• Incluído código de erro que reporta casos de reset do sistema, em caso de falha ou reset do carregador.",
