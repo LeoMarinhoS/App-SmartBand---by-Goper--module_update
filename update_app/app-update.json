@@ -1,8 +1,14 @@
 {
-  "versionCode": 134,
-  "versionName": "3.58",
+  "versionCode": 135,
+  "versionName": "3.62",
   "apkUrl": "https://raw.githubusercontent.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/main/update_app/SmartApp%20-%20by%20Goper.apk",
   "releaseNotes": [
+    "3.62",
+    "• Migração AWS...",
+    "• Agora o App passa a usar o banco de dados AWS cpara serviços remotos e telemetria.",
+    "• Correção de alinhamento das libs 16kb",
+    "• By: Leandro Marinho",
+    "",
     "3.58",
     "• Agora as horas do SmartBand precisam ser setadas manualmente.",
     "• Ao conectar um SmartBand, se a hora do SmartBand estiver atradada, o app pergunta se deseja sincronizar a hora do SmartBand com a hora do celular.",
