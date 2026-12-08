@@ -1,10 +1,10 @@
 {
   "hardware": "v6",
-  "version": "3.2.42",
+  "version": "3.2.44",
   "firmwareUrl": "https://github.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/raw/refs/heads/main/update_firmware/smartband-v6-nrf54L15.signed.bin",
   "sha256": "",
   "releaseNotes": [
-    "3.2.42",
+    "3.2.44",
     "• Em modo Systemof, agora consome em torno de 25,8 µA.",
     "• Limite máximo de páginas de treino definido para 50, cerca de 25KB, Cerca de 6,5 horas de treino contínuo com FC válida. paginas mais antigas são descartadas, mantendo apenas as mais recentes.",
     "• O SmartBand passa a anunciar a versão do firmware no Bluetooth, permitindo que o app atualize automaticamente as pulseiras desatualizadas por perto, mesmo sem estarem conectadas.",
