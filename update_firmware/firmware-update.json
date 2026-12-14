@@ -1,9 +1,13 @@
 {
   "hardware": "v6",
-  "version": "3.3.50",
+  "version": "3.3.51",
   "firmwareUrl": "https://github.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/raw/refs/heads/main/update_firmware/smartband-v6-nrf54L15.signed.bin",
   "sha256": "",
   "releaseNotes": [
+    "3.3.51",
+    "• Agora, o SmartBand desliga os anúncios BPM em 30 segundos consecutivos sem pele detectada.",
+    "• Repetidor de anúncios, quando habilitado, só repete com pele detectada, para quando bate os 30 segundos sem pele.",
+    "",
     "3.3.50",
     "• Em modo Systemof, agora o SmartBand acorda a cada 1 hora para atualizar o horário, e caixa preta!.",
     "• Em modo Systemof, agora consome em torno de 25,8 µA.",
