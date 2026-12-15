@@ -1,10 +1,10 @@
 {
   "hardware": "v6",
-  "version": "3.3.58",
+  "version": "3.3.59",
   "firmwareUrl": "https://github.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/raw/refs/heads/main/update_firmware/smartband-v6-nrf54L15.signed.bin",
   "sha256": "",
   "releaseNotes": [
-    "3.3.58",
+    "3.3.59",
     "• Retorno de tipo de atividade (corrida, caminhada, ciclismo) na notificação de treino.",
     "• Agora, o SmartBand desliga os anúncios BPM em 30 segundos consecutivos sem pele detectada.",
     "• Repetidor de anúncios, quando habilitado, só repete com pele detectada, para quando bate os 30 segundos sem pele.",
