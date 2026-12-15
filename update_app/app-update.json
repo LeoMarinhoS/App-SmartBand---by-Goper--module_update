@@ -1,8 +1,11 @@
 {
-  "versionCode": 149,
-  "versionName": "3.71",
+  "versionCode": 150,
+  "versionName": "3.72",
   "apkUrl": "https://raw.githubusercontent.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/main/update_app/SmartApp%20-%20by%20Goper.apk",
   "releaseNotes": [
+    "3.72",
+    "• Informações de tipos de atividade e movimento",
+    "• Debug BLE emplementado no app para instalações de Engenhria.",
     "3.71",
     "• Atualização automática de firmware mais confiável: não é interrompida se o celular bloquear a tela e não se repete sem necessidade.",
     "• Após cada atualização de firmware, a hora do SmartBand é acertada automaticamente com a hora do celular.",
