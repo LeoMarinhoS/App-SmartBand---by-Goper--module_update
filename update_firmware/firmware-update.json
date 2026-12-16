@@ -1,9 +1,14 @@
 {
   "hardware": "v6",
-  "version": "3.3.59",
+  "version": "3.3.61",
   "firmwareUrl": "https://github.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/raw/refs/heads/main/update_firmware/smartband-v6-nrf54L15.signed.bin",
   "sha256": "",
   "releaseNotes": [
+    "3.3.61",
+    "• Correção que faz com que o led laranja não acenda mais logo após detectar falta de contato com a pele, antes de ativar o load",
+    "• Anúncios BLE agora desligam imediatamente após detectar falta de contato com a pele, sem esperar 30 segundos.",
+    "• Essa é a Engenharia, aplicação prática do conhecimento científico!",
+    "",
     "3.3.59",
     "• Retorno de tipo de atividade (corrida, caminhada, ciclismo) na notificação de treino.",
     "• Agora, o SmartBand desliga os anúncios BPM em 30 segundos consecutivos sem pele detectada.",
