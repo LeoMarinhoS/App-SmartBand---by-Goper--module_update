@@ -1,10 +1,12 @@
 {
   "hardware": "v6",
-  "version": "3.3.64",
+  "version": "3.3.66",
   "firmwareUrl": "https://github.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/raw/refs/heads/main/update_firmware/smartband-v6-nrf54L15.signed.bin",
   "sha256": "",
   "releaseNotes": [
-    "3.3.64",
+    "3.3.66",
+    "• Repetição de sinal agora inicializa com padrão ligado no modo treino e anunciando.",
+    "• Tempo para religar anúncio após pele e atividade detectadas, reduzido de 10 para 8 segundos.",
     "• Agora o firmware diz quando esta com o anunciando métricas via BLE.",
     "• Correção que faz com que o led laranja não acenda mais logo após detectar falta de contato com a pele, antes de ativar o load",
     "• Anúncios BLE agora desligam imediatamente após detectar falta de contato com a pele, sem esperar 30 segundos.",
