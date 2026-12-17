@@ -1,10 +1,10 @@
 {
   "hardware": "v6",
-  "version": "3.3.68",
+  "version": "3.3.69",
   "firmwareUrl": "https://github.com/LeoMarinhoS/App-SmartBand---by-Goper--module_update/raw/refs/heads/main/update_firmware/smartband-v6-nrf54L15.signed.bin",
   "sha256": "",
   "releaseNotes": [
-    "3.3.68",
+    "3.3.69",
     "• Repetição de sinal agora inicializa com padrão ligado no modo treino e anunciando.",
     "• Tempo para religar anúncio após pele e atividade detectadas, reduzido de 10 para 6 segundos.",
     "• Agora o firmware diz quando esta com o anunciando métricas via BLE.",
